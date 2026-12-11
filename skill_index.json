@@ -1,0 +1,73 @@
+{
+  "skills": {
+    "math_skill": {
+      "skill_id": "math_skill",
+      "domain": "Mathematics",
+      "description": "Algebra, linear equations, eigenvalues, and calculus steps",
+      "keywords": [
+        "math",
+        "solve",
+        "equation",
+        "algebra",
+        "eigenvalue",
+        "calculate",
+        "x",
+        "integral"
+      ],
+      "file": "math_skill.safetensors",
+      "size_mb": 19.92,
+      "size_mib": 19.0
+    },
+    "python_skill": {
+      "skill_id": "python_skill",
+      "domain": "Python",
+      "description": "Clean Python functions, algorithms, and data structures",
+      "keywords": [
+        "python",
+        "def",
+        "function",
+        "palindrome",
+        "list",
+        "dict",
+        "script"
+      ],
+      "file": "python_skill.safetensors",
+      "size_mb": 19.92,
+      "size_mib": 19.0
+    },
+    "html_skill": {
+      "skill_id": "html_skill",
+      "domain": "HTML / Web",
+      "description": "Semantic HTML5 components, forms, and responsive layouts",
+      "keywords": [
+        "html",
+        "button",
+        "form",
+        "div",
+        "webpage",
+        "tag",
+        "css"
+      ],
+      "file": "html_skill.safetensors",
+      "size_mb": 19.92,
+      "size_mib": 19.0
+    },
+    "robotics_skill": {
+      "skill_id": "robotics_skill",
+      "domain": "Robotics & Physics",
+      "description": "PID control, Kalman filters, kinematics, and quantum/physics equations",
+      "keywords": [
+        "robotics",
+        "pid",
+        "kalman",
+        "physics",
+        "schrodinger",
+        "kinematics",
+        "sensor"
+      ],
+      "file": "robotics_skill.safetensors",
+      "size_mb": 19.92,
+      "size_mib": 19.0
+    }
+  }
+}
