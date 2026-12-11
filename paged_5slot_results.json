@@ -1,0 +1,100 @@
+{
+  "hot_pool_size": 5,
+  "total_skills": 10,
+  "pack_size_mib": 18.98,
+  "hot_pool_total_mib": 94.9,
+  "avg_forgetting_delta_loss": 0.0,
+  "case_hot_ram": {
+    "name": "Hot Pool Hit (python_skill in RAM)",
+    "resident_pool_after": [
+      "math_skill",
+      "html_skill",
+      "robotics_skill",
+      "science_skill",
+      "python_skill"
+    ],
+    "swap_events": [
+      {
+        "skill_id": "python_skill",
+        "location": "HOT_RESIDENT_POOL",
+        "slot_idx": 1,
+        "evicted_skill": null,
+        "evict_ms": 0.0,
+        "ssd_load_ms": 0.0,
+        "total_swap_ms": 0.09
+      }
+    ],
+    "swap_ms": 0.09,
+    "gen_ms": 5072.5,
+    "total_ms": 5073.0,
+    "tokens": 48,
+    "tok_per_sec": 9.46,
+    "rss_mb": 1813.4,
+    "output_preview": "```python def is_palindrome(s: str) -> bool:     return s.lower() == s.lower()[::-1] and a"
+  },
+  "case_cold_ssd_evict_swap": {
+    "name": "Cold SSD Swap (cpp_skill evicts unneeded slot)",
+    "resident_pool_after": [
+      "html_skill",
+      "robotics_skill",
+      "science_skill",
+      "python_skill",
+      "cpp_skill"
+    ],
+    "swap_events": [
+      {
+        "skill_id": "cpp_skill",
+        "location": "COLD_SSD_SWAP",
+        "slot_idx": 0,
+        "evicted_skill": "math_skill",
+        "evict_ms": 0.004,
+        "ssd_load_ms": 6.842,
+        "total_swap_ms": 7.129
+      }
+    ],
+    "swap_ms": 7.13,
+    "gen_ms": 4848.5,
+    "total_ms": 4855.9,
+    "tokens": 48,
+    "tok_per_sec": 9.88,
+    "rss_mb": 1813.6,
+    "output_preview": "```cpp int sum_vec(const std::vector<int>& v) { int s=0; for(int x:v) s+=x; return s; } in"
+  },
+  "case_mixed_hot_plus_cold": {
+    "name": "Mixed (python_skill Hot + quantum_skill Cold SSD)",
+    "resident_pool_after": [
+      "robotics_skill",
+      "science_skill",
+      "cpp_skill",
+      "python_skill",
+      "quantum_skill"
+    ],
+    "swap_events": [
+      {
+        "skill_id": "python_skill",
+        "location": "HOT_RESIDENT_POOL",
+        "slot_idx": 1,
+        "evicted_skill": null,
+        "evict_ms": 0.0,
+        "ssd_load_ms": 0.0,
+        "total_swap_ms": 0.251
+      },
+      {
+        "skill_id": "quantum_skill",
+        "location": "COLD_SSD_SWAP",
+        "slot_idx": 2,
+        "evicted_skill": "html_skill",
+        "evict_ms": 0.008,
+        "ssd_load_ms": 6.373,
+        "total_swap_ms": 6.614
+      }
+    ],
+    "swap_ms": 6.87,
+    "gen_ms": 3250.1,
+    "total_ms": 3257.3,
+    "tokens": 30,
+    "tok_per_sec": 9.21,
+    "rss_mb": 1813.8,
+    "output_preview": "```python def square(x: int) -> int:     return x * x ``` | H|psi> = E|psi>."
+  }
+}

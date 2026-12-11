@@ -1,0 +1,126 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "partition": {
+    "total_params": 494032768,
+    "static_backbone_attn_norm_params": 44111744,
+    "static_embed_params": 136134656,
+    "skill_slot_params": 313786368,
+    "backbone_core_pct": 12.33,
+    "backbone_slot_pct": 87.67,
+    "slot_size_mib": 598.5
+  },
+  "initial_eval": {
+    "math_skill": {
+      "loss": 1.7158,
+      "ppl": 5.56
+    },
+    "code_skill": {
+      "loss": 1.7109,
+      "ppl": 5.53
+    },
+    "science_skill": {
+      "loss": 2.2501,
+      "ppl": 9.49
+    }
+  },
+  "ours_right_after": {
+    "math_skill": {
+      "loss": 1.4673,
+      "ppl": 4.34
+    },
+    "code_skill": {
+      "loss": 1.4642,
+      "ppl": 4.32
+    },
+    "science_skill": {
+      "loss": 1.8221,
+      "ppl": 6.18
+    }
+  },
+  "ours_after_all": {
+    "math_skill": {
+      "loss": 1.4673,
+      "ppl": 4.34
+    },
+    "code_skill": {
+      "loss": 1.4642,
+      "ppl": 4.32
+    },
+    "science_skill": {
+      "loss": 1.8221,
+      "ppl": 6.18
+    }
+  },
+  "ours_avg_forgetting_delta_loss": 0.0,
+  "baseline_right_after": {
+    "math_skill": {
+      "loss": 1.4673,
+      "ppl": 4.34
+    },
+    "code_skill": {
+      "loss": 1.4293,
+      "ppl": 4.18
+    },
+    "science_skill": {
+      "loss": 1.8441,
+      "ppl": 6.32
+    }
+  },
+  "baseline_after_all": {
+    "math_skill": {
+      "loss": 1.6129,
+      "ppl": 5.02
+    },
+    "code_skill": {
+      "loss": 1.5171,
+      "ppl": 4.56
+    },
+    "science_skill": {
+      "loss": 1.8441,
+      "ppl": 6.32
+    }
+  },
+  "baseline_avg_forgetting_delta_loss": 0.1167,
+  "avg_cold_ssd_swap_ms": 117.42,
+  "scaling_n1_to_n20": [
+    {
+      "num_skills_on_ssd": 1,
+      "disk_vault_mb": 2394.0,
+      "active_rss_mb": 3543.1,
+      "swap_latency_ms": 120.6
+    },
+    {
+      "num_skills_on_ssd": 5,
+      "disk_vault_mb": 3591.0,
+      "active_rss_mb": 3543.1,
+      "swap_latency_ms": 124.1
+    },
+    {
+      "num_skills_on_ssd": 10,
+      "disk_vault_mb": 6583.6,
+      "active_rss_mb": 3263.1,
+      "swap_latency_ms": 127.3
+    },
+    {
+      "num_skills_on_ssd": 15,
+      "disk_vault_mb": 9576.1,
+      "active_rss_mb": 3253.1,
+      "swap_latency_ms": 135.5
+    },
+    {
+      "num_skills_on_ssd": 20,
+      "disk_vault_mb": 12568.7,
+      "active_rss_mb": 3253.1,
+      "swap_latency_ms": 126.3
+    }
+  ],
+  "orchestrator_demo": {
+    "prompt": "Solve 4x - 5 = 19 and then write a Python function to square a number.",
+    "selected_skills": [
+      "math_skill",
+      "code_skill"
+    ],
+    "total_time_ms": 8687.4,
+    "final_response": "To solve the equation \\(4x - 5 = 19\\), follow these steps:\n\n1. Add 5 to both sides of the equation:\n```python\ndef square(x):\n    return x ** 2\n```"
+  }
+}

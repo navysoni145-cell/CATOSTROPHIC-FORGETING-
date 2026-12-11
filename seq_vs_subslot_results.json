@@ -1,0 +1,101 @@
+{
+  "pack_sizes_mib": {
+    "math_skill_r24": 19.0,
+    "python_skill_r24": 19.0,
+    "robotics_skill_r24": 19.0,
+    "math_skill_r12": 9.51,
+    "python_skill_r12": 9.51,
+    "robotics_skill_r12": 9.51,
+    "math_skill_r8": 6.34,
+    "python_skill_r8": 6.34,
+    "robotics_skill_r8": 6.34
+  },
+  "forgetting_eval_by_rank": {
+    "r24": {
+      "math_skill": {
+        "loss": 1.3337,
+        "ppl": 3.8
+      },
+      "python_skill": {
+        "loss": 1.3556,
+        "ppl": 3.88
+      },
+      "robotics_skill": {
+        "loss": 4.4736,
+        "ppl": 87.67
+      }
+    },
+    "r12": {
+      "math_skill": {
+        "loss": 1.3026,
+        "ppl": 3.68
+      },
+      "python_skill": {
+        "loss": 1.414,
+        "ppl": 4.11
+      },
+      "robotics_skill": {
+        "loss": 4.56,
+        "ppl": 95.59
+      }
+    },
+    "r8": {
+      "math_skill": {
+        "loss": 1.6934,
+        "ppl": 5.44
+      },
+      "python_skill": {
+        "loss": 1.3911,
+        "ppl": 4.02
+      },
+      "robotics_skill": {
+        "loss": 4.5219,
+        "ppl": 92.01
+      }
+    }
+  },
+  "test_2_skills": {
+    "sequential_1_by_1": {
+      "slot_budget": "24/24 per step (18.98 MiB x 2 swaps)",
+      "swap_ms": 20.41,
+      "gen_ms": 6964.3,
+      "total_ms": 6985.9,
+      "tokens": 69,
+      "tok_per_sec": 9.88,
+      "rss_mb": 1742.4,
+      "output": "To solve 3x + 7 = 22, subtract 7: 3x = 15. Divide by 3: x = 5.\n\n```python\ndef solve_linear(a: float, b: float, c: float) -> float:\n    return (c - b) / a\n```"
+    },
+    "divided_7_over_2_subslots": {
+      "slot_budget": "12+12 = 24 simultaneous (9.49 + 9.49 = 18.98 MiB)",
+      "swap_ms": 13.91,
+      "gen_ms": 12419.9,
+      "total_ms": 12434.3,
+      "tokens": 128,
+      "tok_per_sec": 10.29,
+      "rss_mb": 1742.6,
+      "output": "To solve the linear equation \\(3x + 7 = 22\\) step-by-step, we follow these steps:\n\n1. Subtract 7: \\(3x = 15\\).\n2. Divide by 3: \\(x = 5\\).\n\nSo, the solution is \\(x = 5\\).\n\nNow, let's define a Python function `solve_linear` that takes three parameters: \\(a\\), \\(b\\), and \\(c\\). The function will use the formula \\(x = (c - b) / a\\):\n\n```python\ndef solve_linear(a: float, b: float,"
+    }
+  },
+  "test_3_skills": {
+    "sequential_1_by_1": {
+      "slot_budget": "24/24 per step (18.98 MiB x 3 swaps)",
+      "swap_ms": 29.64,
+      "gen_ms": 11488.3,
+      "total_ms": 11519.4,
+      "tokens": 113,
+      "tok_per_sec": 9.81,
+      "rss_mb": 1743.1,
+      "output": "Subtract 7: 3x = 15. Divide by 3: x = 5.\n\n```python\ndef solve_linear(a: float, b: float, c: float) -> float:\n    return (c - b) / a\n```\n\nIn a proportional-integral-derivative (PID) controller, the integral term \\( K_i \\) represents an accumulation of error over time. The integral term helps to smooth out steady-state errors and reduces steady-state error. Here's how it works:\n\n1. **Proport"
+    },
+    "divided_7_over_3_subslots": {
+      "slot_budget": "8+8+8 = 24 simultaneous (6.33 x 3 = 18.98 MiB)",
+      "swap_ms": 18.19,
+      "gen_ms": 16283.7,
+      "total_ms": 16302.3,
+      "tokens": 168,
+      "tok_per_sec": 10.31,
+      "rss_mb": 1676.5,
+      "output": "To solve the linear equation \\(3x + 7 = 22\\), we can follow these steps:\n\n1. Subtract 7 from both sides: \\(3x = 15\\).\n2. Divide by 3: \\(x = 5\\).\n\nSo, the solution to the equation is \\(x = 5\\). Now, let's implement this in Python using the `sympy` library for symbolic computation.\n\n```python\nimport sympy as sp\n\n# Define the variable\nx = sp.symbols('x')\n\n# Define the equation\nequation = 3*x + 7 - 22\n\n# Solve the equation\nsolution = sp.solve(equation, x)\n\nprint(solution[0])\n```\n\nThis will output:\n```\n5\n```\n\nThe `solve_linear`"
+    }
+  }
+}

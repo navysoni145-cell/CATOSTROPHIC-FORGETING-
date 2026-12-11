@@ -1,0 +1,6 @@
+*.safetensors
+*.zst
+*workspace/
+__pycache__/
+*.pyc
+.cache/

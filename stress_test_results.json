@@ -1,0 +1,197 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "total_routable_skills": 16,
+  "total_ssd_vault_gb": 9.94,
+  "crashes_single_requests": 0,
+  "crashes_continuous_chain": 0,
+  "single_skill_requests": [
+    {
+      "skill": "math_skill",
+      "routed": "math_skill",
+      "routed_ok": true,
+      "swap_ms": 8864.9,
+      "gen_ms": 4606.7,
+      "total_ms": 13479.2,
+      "rss_mb": 1405.5,
+      "status": "OK",
+      "output_preview": "To solve the equation \\(2x + 4 = 10\\), follow these steps:  1. Subtrac"
+    },
+    {
+      "skill": "code_skill",
+      "routed": "math_skill",
+      "routed_ok": false,
+      "swap_ms": 357.5,
+      "gen_ms": 2326.1,
+      "total_ms": 2695.9,
+      "rss_mb": 1409.6,
+      "status": "OK",
+      "output_preview": "Binary search is an efficient algorithm for finding the position of a "
+    },
+    {
+      "skill": "science_skill",
+      "routed": "math_skill",
+      "routed_ok": false,
+      "swap_ms": 338.2,
+      "gen_ms": 1403.8,
+      "total_ms": 1749.8,
+      "rss_mb": 1413.2,
+      "status": "OK",
+      "output_preview": "The organelle that makes ATP is the mitochondrion."
+    },
+    {
+      "skill": "html_skill",
+      "routed": "html_skill",
+      "routed_ok": true,
+      "swap_ms": 2515.3,
+      "gen_ms": 1234.5,
+      "total_ms": 3756.0,
+      "rss_mb": 1416.9,
+      "status": "OK",
+      "output_preview": "```html <button>Click me!</button> ```"
+    },
+    {
+      "skill": "python_skill",
+      "routed": "python_skill",
+      "routed_ok": true,
+      "swap_ms": 3006.9,
+      "gen_ms": 2315.2,
+      "total_ms": 5328.1,
+      "rss_mb": 1420.0,
+      "status": "OK",
+      "output_preview": "```python def add_numbers(a, b):     \"\"\"     Add two numbers and retur"
+    },
+    {
+      "skill": "cpp_skill",
+      "routed": "cpp_skill",
+      "routed_ok": true,
+      "swap_ms": 2507.5,
+      "gen_ms": 2310.0,
+      "total_ms": 4824.2,
+      "rss_mb": 1423.4,
+      "status": "OK",
+      "output_preview": "```cpp #include <vector>  // Function to calculate the sum of all elem"
+    },
+    {
+      "skill": "adv_math_skill",
+      "routed": "adv_math_skill",
+      "routed_ok": true,
+      "swap_ms": 2457.4,
+      "gen_ms": 2382.0,
+      "total_ms": 4846.0,
+      "rss_mb": 1427.4,
+      "status": "OK",
+      "output_preview": "The eigenvalues of the matrix \\(\\begin{pmatrix} 2 & 1 \\\\ 1 & 2"
+    },
+    {
+      "skill": "quantum_physics_skill",
+      "routed": "quantum_physics_skill",
+      "routed_ok": true,
+      "swap_ms": 2428.9,
+      "gen_ms": 2274.8,
+      "total_ms": 4710.5,
+      "rss_mb": 1427.4,
+      "status": "OK",
+      "output_preview": "The time-independent Schr\u00f6dinger equation is given by:  \\[ -\\frac{\\hba"
+    },
+    {
+      "skill": "robotics_skill",
+      "routed": "robotics_skill",
+      "routed_ok": true,
+      "swap_ms": 2508.0,
+      "gen_ms": 2279.7,
+      "total_ms": 4793.9,
+      "rss_mb": 1427.4,
+      "status": "OK",
+      "output_preview": "In Proportional-Integral-Derivative (PID) control systems, the integra"
+    },
+    {
+      "skill": "aerospace_skill",
+      "routed": "aerospace_skill",
+      "routed_ok": true,
+      "swap_ms": 2570.8,
+      "gen_ms": 2337.2,
+      "total_ms": 4916.0,
+      "rss_mb": 1427.4,
+      "status": "OK",
+      "output_preview": "The Tsiolkovsky rocket equation is a fundamental principle in aerospac"
+    },
+    {
+      "skill": "ml_systems_skill",
+      "routed": "math_skill",
+      "routed_ok": false,
+      "swap_ms": 349.7,
+      "gen_ms": 2296.0,
+      "total_ms": 2652.8,
+      "rss_mb": 1427.4,
+      "status": "OK",
+      "output_preview": "FlashAttention solves the issue of high computational costs associated"
+    },
+    {
+      "skill": "cryptography_skill",
+      "routed": "cryptography_skill",
+      "routed_ok": true,
+      "swap_ms": 2512.0,
+      "gen_ms": 1811.4,
+      "total_ms": 4331.1,
+      "rss_mb": 1427.4,
+      "status": "OK",
+      "output_preview": "The output bit length of SHA-256 is 256 bits."
+    },
+    {
+      "skill": "bioinformatics_skill",
+      "routed": "bioinformatics_skill",
+      "routed_ok": true,
+      "swap_ms": 2455.1,
+      "gen_ms": 2283.6,
+      "total_ms": 4744.9,
+      "rss_mb": 1430.0,
+      "status": "OK",
+      "output_preview": "CRISPR-Cas9 is a gene editing tool that targets specific DNA sequences"
+    },
+    {
+      "skill": "rust_systems_skill",
+      "routed": "rust_systems_skill",
+      "routed_ok": true,
+      "swap_ms": 2528.1,
+      "gen_ms": 2385.8,
+      "total_ms": 4920.6,
+      "rss_mb": 1430.0,
+      "status": "OK",
+      "output_preview": "Rust uses `Arc<Mutex<T>>` for several reasons:  1. **Memory Safety**: "
+    },
+    {
+      "skill": "embedded_fpga_skill",
+      "routed": "embedded_fpga_skill",
+      "routed_ok": true,
+      "swap_ms": 2523.5,
+      "gen_ms": 2362.0,
+      "total_ms": 4892.4,
+      "rss_mb": 1430.2,
+      "status": "OK",
+      "output_preview": "The four standard SPI (Serial Peripheral Interface) bus lines are:  1."
+    },
+    {
+      "skill": "econometrics_skill",
+      "routed": "cryptography_skill",
+      "routed_ok": false,
+      "swap_ms": 349.7,
+      "gen_ms": 2317.0,
+      "total_ms": 2680.5,
+      "rss_mb": 1430.9,
+      "status": "OK",
+      "output_preview": "The Sharpe ratio is a measure of risk-adjusted return for an investmen"
+    }
+  ],
+  "continuous_16_skill_chain": {
+    "status": "OK (NO CRASH)",
+    "skills_requested": 16,
+    "skills_executed": 14,
+    "control_commands_emitted": 42,
+    "total_swap_ms": 26376.6,
+    "total_gen_ms": 33961.6,
+    "total_time_ms": 60436.4,
+    "rss_start_mb": 440.2,
+    "rss_end_mb": 1469.4,
+    "rss_net_delta_mb": 1029.1
+  }
+}

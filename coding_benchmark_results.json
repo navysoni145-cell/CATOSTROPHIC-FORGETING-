@@ -1,0 +1,152 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "sequence": [
+    "html_skill",
+    "python_skill",
+    "cpp_skill"
+  ],
+  "slot_size_mib": 598.5,
+  "initial_eval": {
+    "html_skill": {
+      "loss": 2.9103,
+      "ppl": 18.36
+    },
+    "python_skill": {
+      "loss": 1.1674,
+      "ppl": 3.21
+    },
+    "cpp_skill": {
+      "loss": 1.7401,
+      "ppl": 5.7
+    }
+  },
+  "train_time_s": {
+    "html_skill": 27.23,
+    "python_skill": 19.82,
+    "cpp_skill": 32.56
+  },
+  "ours_right_after": {
+    "html_skill": {
+      "loss": 2.2462,
+      "ppl": 9.45
+    },
+    "python_skill": {
+      "loss": 0.7336,
+      "ppl": 2.08
+    },
+    "cpp_skill": {
+      "loss": 1.3249,
+      "ppl": 3.76
+    }
+  },
+  "ours_after_all": {
+    "html_skill": {
+      "loss": 2.2462,
+      "ppl": 9.45
+    },
+    "python_skill": {
+      "loss": 0.7336,
+      "ppl": 2.08
+    },
+    "cpp_skill": {
+      "loss": 1.3249,
+      "ppl": 3.76
+    }
+  },
+  "ours_avg_forgetting_delta_loss": 0.0,
+  "baseline_right_after": {
+    "html_skill": {
+      "loss": 2.2462,
+      "ppl": 9.45
+    },
+    "python_skill": {
+      "loss": 0.6089,
+      "ppl": 1.84
+    },
+    "cpp_skill": {
+      "loss": 1.2024,
+      "ppl": 3.33
+    }
+  },
+  "baseline_after_all": {
+    "html_skill": {
+      "loss": 2.5427,
+      "ppl": 12.71
+    },
+    "python_skill": {
+      "loss": 0.8624,
+      "ppl": 2.37
+    },
+    "cpp_skill": {
+      "loss": 1.2024,
+      "ppl": 3.33
+    }
+  },
+  "baseline_avg_forgetting_delta_loss": 0.275,
+  "cold_ssd_swap_ms": {
+    "html_skill": 119.74,
+    "python_skill": 120.14,
+    "cpp_skill": 122.65
+  },
+  "active_rss_mb": {
+    "html_skill": 3868.2,
+    "python_skill": 3868.2,
+    "cpp_skill": 3868.2
+  },
+  "orchestrator_demo": {
+    "prompt": "Create an HTML button tag; then write a Python function to check a palindrome; and then write a C++ function using std::string to check if a number is even.",
+    "selected_skills": [
+      "html_skill",
+      "python_skill",
+      "cpp_skill"
+    ],
+    "total_time_ms": 9266.0,
+    "steps": [
+      {
+        "command": "LOAD_SKILL(html_skill)",
+        "latency_ms": 128.01,
+        "output_preview": ""
+      },
+      {
+        "command": "RUN_SKILL(html_skill)",
+        "latency_ms": 2653.04,
+        "output_preview": "```html\n<button>Click Me</button>\n```\n\nThis simple HTML button creates a clickable element that users can click to trigg"
+      },
+      {
+        "command": "UNLOAD_SKILL(html_skill)",
+        "latency_ms": 171.7,
+        "output_preview": ""
+      },
+      {
+        "command": "LOAD_SKILL(python_skill)",
+        "latency_ms": 119.68,
+        "output_preview": ""
+      },
+      {
+        "command": "RUN_SKILL(python_skill)",
+        "latency_ms": 2851.33,
+        "output_preview": "```python\ndef is_palindrome(s):\n    # Remove non-alphanumeric characters and convert to lowercase\n    cleaned_s = ''.joi"
+      },
+      {
+        "command": "UNLOAD_SKILL(python_skill)",
+        "latency_ms": 159.29,
+        "output_preview": ""
+      },
+      {
+        "command": "LOAD_SKILL(cpp_skill)",
+        "latency_ms": 116.38,
+        "output_preview": ""
+      },
+      {
+        "command": "RUN_SKILL(cpp_skill)",
+        "latency_ms": 2902.94,
+        "output_preview": "```cpp\n#include <iostream>\n#include <string>\n\nbool is_even(int num) {\n    // Check if the number is divisible by 2 witho"
+      },
+      {
+        "command": "UNLOAD_SKILL(cpp_skill)",
+        "latency_ms": 155.94,
+        "output_preview": ""
+      }
+    ]
+  }
+}

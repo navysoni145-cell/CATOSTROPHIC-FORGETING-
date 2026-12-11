@@ -1,0 +1,205 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "num_skills_trained": 10,
+  "slot_size_mib": 598.5,
+  "total_ssd_vault_gb": 6.43,
+  "avg_cold_ssd_swap_ms": 3908.97,
+  "active_rss_min_mb": 3707.4,
+  "active_rss_max_mb": 3707.4,
+  "ours_avg_forgetting_delta_loss": 0.0,
+  "baseline_avg_forgetting_delta_loss": 0.0045,
+  "initial_eval": {
+    "adv_math_skill": {
+      "loss": 2.2908,
+      "ppl": 9.88
+    },
+    "quantum_physics_skill": {
+      "loss": 2.04,
+      "ppl": 7.69
+    },
+    "robotics_skill": {
+      "loss": 4.2659,
+      "ppl": 71.23
+    },
+    "aerospace_skill": {
+      "loss": 4.6397,
+      "ppl": 103.52
+    },
+    "ml_systems_skill": {
+      "loss": 4.8018,
+      "ppl": 121.72
+    },
+    "cryptography_skill": {
+      "loss": 2.6159,
+      "ppl": 13.68
+    },
+    "bioinformatics_skill": {
+      "loss": 3.2517,
+      "ppl": 25.83
+    },
+    "rust_systems_skill": {
+      "loss": 3.7431,
+      "ppl": 42.23
+    },
+    "embedded_fpga_skill": {
+      "loss": 5.553,
+      "ppl": 258.0
+    },
+    "econometrics_skill": {
+      "loss": 2.4317,
+      "ppl": 11.38
+    }
+  },
+  "ours_after_all": {
+    "adv_math_skill": {
+      "loss": 1.9822,
+      "ppl": 7.26
+    },
+    "quantum_physics_skill": {
+      "loss": 1.8432,
+      "ppl": 6.32
+    },
+    "robotics_skill": {
+      "loss": 3.8846,
+      "ppl": 48.65
+    },
+    "aerospace_skill": {
+      "loss": 4.0126,
+      "ppl": 55.29
+    },
+    "ml_systems_skill": {
+      "loss": 4.2798,
+      "ppl": 72.23
+    },
+    "cryptography_skill": {
+      "loss": 2.2734,
+      "ppl": 9.71
+    },
+    "bioinformatics_skill": {
+      "loss": 2.9767,
+      "ppl": 19.62
+    },
+    "rust_systems_skill": {
+      "loss": 3.1303,
+      "ppl": 22.88
+    },
+    "embedded_fpga_skill": {
+      "loss": 5.1322,
+      "ppl": 169.4
+    },
+    "econometrics_skill": {
+      "loss": 2.1538,
+      "ppl": 8.62
+    }
+  },
+  "baseline_right_after": {
+    "adv_math_skill": {
+      "loss": 1.9822,
+      "ppl": 7.26
+    },
+    "quantum_physics_skill": {
+      "loss": 1.8315,
+      "ppl": 6.24
+    },
+    "robotics_skill": {
+      "loss": 3.817,
+      "ppl": 45.47
+    },
+    "aerospace_skill": {
+      "loss": 3.9485,
+      "ppl": 51.86
+    },
+    "ml_systems_skill": {
+      "loss": 4.325,
+      "ppl": 75.57
+    },
+    "cryptography_skill": {
+      "loss": 2.1967,
+      "ppl": 9.0
+    },
+    "bioinformatics_skill": {
+      "loss": 2.924,
+      "ppl": 18.62
+    },
+    "rust_systems_skill": {
+      "loss": 3.1027,
+      "ppl": 22.26
+    },
+    "embedded_fpga_skill": {
+      "loss": 4.9877,
+      "ppl": 146.59
+    },
+    "econometrics_skill": {
+      "loss": 2.0272,
+      "ppl": 7.59
+    }
+  },
+  "baseline_after_all": {
+    "adv_math_skill": {
+      "loss": 1.9235,
+      "ppl": 6.84
+    },
+    "quantum_physics_skill": {
+      "loss": 1.7448,
+      "ppl": 5.72
+    },
+    "robotics_skill": {
+      "loss": 3.9571,
+      "ppl": 52.31
+    },
+    "aerospace_skill": {
+      "loss": 4.041,
+      "ppl": 56.88
+    },
+    "ml_systems_skill": {
+      "loss": 4.1831,
+      "ppl": 65.57
+    },
+    "cryptography_skill": {
+      "loss": 2.1875,
+      "ppl": 8.91
+    },
+    "bioinformatics_skill": {
+      "loss": 2.8966,
+      "ppl": 18.11
+    },
+    "rust_systems_skill": {
+      "loss": 3.274,
+      "ppl": 26.42
+    },
+    "embedded_fpga_skill": {
+      "loss": 4.9482,
+      "ppl": 140.92
+    },
+    "econometrics_skill": {
+      "loss": 2.0272,
+      "ppl": 7.59
+    }
+  },
+  "request_1_skill": {
+    "prompt": "Explain the Kalman filter prediction and update equations concisely.",
+    "skills": [
+      "robotics_skill"
+    ],
+    "swap_ms": 2436.0,
+    "gen_ms": 4704.3,
+    "total_ms": 7146.4,
+    "tokens": 64,
+    "tok_per_sec": 8.96,
+    "output": "The Kalman filter is an algorithm used for estimating the state of a system from a series of noisy measurements over time. Here's a simplified explanation of its prediction and update equations:\n\n**Prediction:**\n1. **State Estimate:** Use the current measurement to estimate the state vector \\( \\mathbf{x}_k \\)."
+  },
+  "request_3_skills": {
+    "prompt": "State the time-independent Schrodinger equation; then compute the eigenvalues of [[2, 1], [1, 2]]; and then explain how a PID controller reduces steady-state error.",
+    "skills": [
+      "quantum_physics_skill",
+      "adv_math_skill",
+      "robotics_skill"
+    ],
+    "swap_ms": 5317.6,
+    "gen_ms": 15570.3,
+    "total_ms": 20910.9,
+    "tokens": 193,
+    "tok_per_sec": 9.23,
+    "output": "The time-independent Schr\u00f6dinger equation is given by:\n\n\\[ -\\frac{\\hbar^2}{2m} \\nabla^2 \\psi(x) + V(x)\\psi(x) = E\\psi(x) \\]\n\nwhere:\n- \\( \\psi(x) \\) is the wave function\nTo find the eigenvalues of the matrix [[2, 1], [1, 2]], we need to solve the characteristic equation for this matrix. Let's denote the matrix as A and its elements as follows:\n\n\\[ A = \\begin{bmatrix}\n2 & 1 \\\\\n1 & 2\n\\\nTo reduce steady-state error in a system using a PID (Proportional-Integral-Derivative) controller, you can follow these steps:\n\n1. **Understand the Steady-State Error**: The steady-state error is the difference between the desired output and the actual output over time. It represents the maximum deviation from"
+  }
+}
